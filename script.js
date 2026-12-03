@@ -110,11 +110,13 @@ const registrationForm = document.getElementById('registration-form');
 if (registrationForm) {
   const submitButton = registrationForm.querySelector('[type="submit"]');
   const status = document.getElementById('registration-status');
+  const telegramInvite = document.getElementById('registration-telegram');
   let sending = false;
   registrationForm.addEventListener('submit', async (event) => {
     event.preventDefault();
     if (sending || !registrationForm.reportValidity()) return;
     status.classList.remove('registration-status-success');
+    if (telegramInvite) telegramInvite.hidden = true;
     if (window.location.protocol === 'file:') {
       status.textContent = 'Для отправки заявки откройте сайт через сервер.';
       return;
@@ -147,6 +149,7 @@ if (registrationForm) {
       registrationForm.reset();
       status.classList.add('registration-status-success');
       status.textContent = 'Спасибо! Ваша заявка принята. Менеджер свяжется с вами.';
+      if (telegramInvite) telegramInvite.hidden = false;
     } catch {
       status.textContent = 'Не удалось получить подтверждение заявки. Проверьте соединение и свяжитесь с организатором перед повторной отправкой.';
     } finally {

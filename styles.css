@@ -69,6 +69,22 @@ h3 { margin: 0 0 14px; font-size: 18px; line-height: 1.3; font-weight: 600; }
 .photo-strip img { display: block; flex: none; width: max(20vw, 260px); height: 235px; object-fit: cover; }
 @keyframes photo-loop { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .photo-track { animation: none; } }
+.telegram-invite { padding-block: 72px; background: #fff; }
+.telegram-invite-card { display: flex; align-items: center; justify-content: space-between; gap: 48px; padding: 38px 42px; border: 1px solid #72bdaf; border-radius: 28px; background: #effcf9; }
+.telegram-invite-copy { flex: 1 1 auto; min-width: 0; }
+.telegram-invite-copy h2 { font-size: clamp(26px, 2.1vw, 34px); }
+.telegram-invite-copy > p:last-child { margin: 14px 0 0; font-size: 15px; line-height: 1.6; }
+.telegram-button { flex: none; background: #147c6a; }
+.telegram-button:hover { background: #0e6859; }
+.telegram-button-icon { font-size: 19px; transform: rotate(-35deg); }
+.registration-telegram { margin-top: 20px; padding: 20px; border-radius: 16px; background: #effcf9; }
+.registration-telegram p { margin: 0 0 14px; font-size: 14px; line-height: 1.55; }
+.registration-telegram .button { min-height: 44px; padding: 9px 18px; }
+.footer-telegram { background: #147c6a; }
+.telegram-floating { position: fixed; z-index: 20; right: 22px; bottom: 22px; display: inline-flex; align-items: center; gap: 10px; min-height: 50px; padding: 11px 18px; border-radius: 999px; background: #147c6a; box-shadow: 0 10px 28px rgba(0, 76, 65, .28); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; transition: transform .2s ease, background .2s ease; }
+.telegram-floating:hover { transform: translateY(-2px); background: #0e6859; }
+.telegram-floating:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.telegram-floating svg { width: 23px; height: 23px; fill: currentColor; }
 .reviews { padding-block: 0 88px; }
 .reviews .label { font-size: 14px; }
 .reviews-slider { display: flex; gap: 24px; margin-top: 40px; padding-bottom: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: #72bdaf transparent; }
@@ -182,6 +198,7 @@ a.history-read:hover { background: var(--green); }
   .experts-slider { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); overflow: visible; padding-bottom: 0; }
 }
 @media (max-width: 1000px) {
+  .telegram-invite-card { align-items: flex-start; flex-direction: column; gap: 28px; padding: 32px; }
   .club-session { grid-template-columns: 170px minmax(0, 1fr); gap: 24px; padding: 28px; }
   .club-session-body .program-topics { grid-template-columns: 1fr; gap: 20px; }
 
@@ -202,6 +219,11 @@ a.history-read:hover { background: var(--green); }
   .photo-strip img { height: 190px; }
 }
 @media (max-width: 600px) {
+  .telegram-invite { padding-block: 48px; }
+  .telegram-invite-card { align-items: flex-start; flex-direction: column; gap: 24px; padding: 26px 24px; border-radius: 22px; }
+  .telegram-invite .telegram-button { width: 100%; }
+  .telegram-floating { right: 14px; bottom: 14px; width: 50px; height: 50px; min-height: 50px; padding: 0; justify-content: center; }
+  .telegram-floating span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .club-session { grid-template-columns: minmax(0, 1fr); gap: 22px; padding: 22px 20px; border-radius: 22px; }
   .club-session-meta { flex-direction: row; flex-wrap: wrap; align-items: center; }
   .club-session-title { font-size: 20px; }

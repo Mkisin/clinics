@@ -105,6 +105,19 @@
         <img src="old/15_5.jpg" alt="Прошедший конгресс: фото 5" width="460" height="240" loading="lazy">
       </div>
     </section>
+    <section class="telegram-invite" aria-labelledby="telegram-invite-title">
+      <div class="container telegram-invite-card">
+        <div class="telegram-invite-copy">
+          <p class="label">Telegram-группа встречи</p>
+          <h2 id="telegram-invite-title">Новости встречи — в Telegram</h2>
+          <p>Новости программы, представление спикеров и полезные материалы для руководителей частных клиник.</p>
+        </div>
+        <a class="button telegram-button" href="https://t.me/+BWfL8rwydEU4NDUy" target="_blank" rel="noopener noreferrer nofollow">
+          <span class="telegram-button-icon" aria-hidden="true">➤</span>
+          Присоединиться к группе
+        </a>
+      </div>
+    </section>
     <section class="audience" aria-labelledby="audience-title">
       <div class="container">
         <p class="label">Для кого</p>
@@ -351,6 +364,10 @@
           <!-- Кнопка включается после подключения обработчика JavaScript. -->
           <button class="registration-submit" type="submit" disabled>ПОДАТЬ ЗАЯВКУ</button>
           <p class="registration-status" id="registration-status" role="status" aria-live="polite"></p>
+          <div class="registration-telegram" id="registration-telegram" hidden>
+            <p>Присоединяйтесь к Telegram-группе встречи, чтобы получать важные сообщения, материалы и организационные обновления.</p>
+            <a class="button telegram-button" href="https://t.me/+BWfL8rwydEU4NDUy" target="_blank" rel="noopener noreferrer nofollow">Перейти в Telegram</a>
+          </div>
           <noscript><p>Для работы формы включите JavaScript.</p></noscript>
         </form>
       </div>
@@ -506,10 +523,16 @@
       </address>
       <div class="footer-actions">
         <a class="button" href="#registration">Зарегистрироваться</a>
+        <a class="button footer-telegram" href="https://t.me/+BWfL8rwydEU4NDUy" target="_blank" rel="noopener noreferrer nofollow">Telegram-группа</a>
         <a class="button" href="#event-title"><span aria-hidden="true">↑</span> Наверх</a>
       </div>
     </div>
   </footer>
+
+  <a class="telegram-floating" href="https://t.me/+BWfL8rwydEU4NDUy" target="_blank" rel="noopener noreferrer nofollow" aria-label="Присоединиться к Telegram-группе встречи">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 2.4a1.6 1.6 0 0 0-1.6-.2L3.2 8.7c-1.2.5-1.2 1.2-.2 1.5l4.3 1.4 1.7 5.2c.2.7.1 1 .8 1 .5 0 .8-.2 1-.4l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.8-.9l2.8-13.6c.3-1.3-.5-1.9-1-1.8ZM9 11.3l9.8-6.2c.5-.3.9-.1.5.2l-8.1 7.3-.3 3.5L9 11.3Z"/></svg>
+    <span>Telegram</span>
+  </a>
 
   <script src="script.js"></script>
 
